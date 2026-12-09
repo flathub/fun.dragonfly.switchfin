@@ -148,7 +148,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/dragonflylee/switchfin.git
-        commit: 9fdb904e9564c71d5c5f516333800e31868f9359
+        commit: 8887b6953076660c5040402fa82d3e8c3ccff3b3
       - type: file
         path: switchfin.svg
         dest: scripts
